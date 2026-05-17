@@ -1,0 +1,50 @@
+[
+  {
+    "id": "talk1",
+    "title": "Introduction to WebAssembly",
+    "speakers": ["Jane Doe"],
+    "categories": ["Web Development", "Performance"],
+    "duration": 60,
+    "description": "A deep dive into the fundamentals of WebAssembly and its applications in modern web development, exploring its performance benefits and use cases beyond the browser."
+  },
+  {
+    "id": "talk2",
+    "title": "State Management with React Hooks",
+    "speakers": ["John Smith", "Alice Johnson"],
+    "categories": ["Frontend", "React"],
+    "duration": 60,
+    "description": "Learn advanced patterns for managing application state using React Hooks, Context API, and custom hooks for building scalable and maintainable applications."
+  },
+  {
+    "id": "talk3",
+    "title": "Serverless Architectures with AWS Lambda",
+    "speakers": ["Bob Williams"],
+    "categories": ["Backend", "Cloud", "AWS"],
+    "duration": 60,
+    "description": "Explore the benefits and challenges of building serverless applications using AWS Lambda, API Gateway, and other related services."
+  },
+  {
+    "id": "talk4",
+    "title": "Machine Learning in the Browser with TensorFlow.js",
+    "speakers": ["Charlie Brown"],
+    "categories": ["AI/ML", "Frontend", "JavaScript"],
+    "duration": 60,
+    "description": "Discover how to run machine learning models directly in the browser using TensorFlow.js, enabling new interactive and privacy-preserving applications."
+  },
+  {
+    "id": "talk5",
+    "title": "Containerization with Docker and Kubernetes",
+    "speakers": ["Diana Prince", "Clark Kent"],
+    "categories": ["DevOps", "Containers"],
+    "duration": 60,
+    "description": "An essential guide to containerizing your applications with Docker and orchestrating them at scale with Kubernetes, covering best practices and common pitfalls."
+  },
+  {
+    "id": "talk6",
+    "title": "Advanced CSS Techniques for Modern Web Design",
+    "speakers": ["Eve Adams"],
+    "categories": ["Frontend", "Design", "CSS"],
+    "duration": 60,
+    "description": "Push the boundaries of web design with advanced CSS features like custom properties, grid layouts, and animation techniques for creating stunning user interfaces."
+  }
+]
